@@ -1,4 +1,4 @@
-🕶️ Tudo Sobre Google Glass – Site Estático Completo
+### 🕶️ Tudo Sobre Google Glass – Site Estático Completo
 
 Este repositório contém um site estático multisseções desenvolvido utilizando HTML5, CSS3 e JavaScript puro, criado com o objetivo de praticar fundamentos essenciais do front-end, incluindo semântica, navegação, interatividade e recursos multimídia do HTML5.
 
